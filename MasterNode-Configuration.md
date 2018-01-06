@@ -1,0 +1,15 @@
+# QT Wallet with GUI
+
+* Synchronized your local wallet.
+* Go to _MoneyBag Nodes_ section and select _MoneyBag Nodes_ tab
+* Click on _Create..._ button
+* In the Alias field, write any name your MoneyBagNode.
+* In the Address field, your external IP address : port P2P (default 43210) click OK.
+* Click _Copy address_ button and Send to the address 30000 MNB exactly
+* Click button “Get Config” and copy the contents.
+* Create or Edit a file named MoneyBagCoin.Conf inside this folder
+  * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\MoneyBagCoin`
+  * Mac: `~/Library/Application Support/MoneyBagCoin`
+  * Linux: `~/.MoneyBagCoin`
+* Replace the rpcuser, rpcpass and port field. 
+* Restart the wallet and press button _Start_ your MoneyBagNode
