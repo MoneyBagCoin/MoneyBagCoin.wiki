@@ -5,7 +5,7 @@
 * Click on _Create..._ button
 * In the Alias field, write any name your MoneyBagNode.
 * In the Address field, your external IP address : port P2P (default 43210) click OK.
-* Click _Copy address_ button and Send to the address 30000 MNB exactly
+* Click _Copy address_ button and Send to the address 30000 MNB exactly, and wait for 15 confirmations
 * Click button “Get Config” and copy the contents.
 * Create or Edit a file named MoneyBagCoin.Conf inside this folder
   * Windows: `C:\Users\<YOUR_USER>\Appdata\Roaming\MoneyBagCoin`
