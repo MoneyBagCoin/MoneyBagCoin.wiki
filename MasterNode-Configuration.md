@@ -1,3 +1,6 @@
+For security reasons, plese made a backup of your wallet.dat before start
+
+
 # QT Wallet with GUI
 
 * Synchronized your local wallet.
