@@ -26,14 +26,14 @@ For security reasons, plese made a backup of your wallet.dat before start
 * `./moneybagcoind masternode outputs`
 * Stop the wallet with `./moneybagcoind stop`
 * Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.Conf` and add the your parameters like this example
-`rpcuser=user
-rpcpassword=password
-staking=0
-daemon=1
-gen=0
-masternode=1
-masternodeprivkey=YOUR_KEY
-externalip=YOUR_EXTERNAL_IP`
+`rpcuser=user`
+`rpcpassword=password`
+`staking=0`
+`daemon=1`
+`gen=0`
+`masternode=1`
+`masternodeprivkey=YOUR_KEY`
+`externalip=YOUR_EXTERNAL_IP`
 
 * Start the wallet with `./moneybagcoind`
 * Start the masternode with `./moneybagcoind masternode start`
