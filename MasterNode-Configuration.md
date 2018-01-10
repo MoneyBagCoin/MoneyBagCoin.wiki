@@ -25,16 +25,7 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Transfer 30.000 MNB to the address created on previous step and, and wait for 20 confirmations
 * `./moneybagcoind masternode outputs`
 * Stop the wallet with `./moneybagcoind stop`
-* Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.Conf` and add the your parameters like this example
-`rpcuser=user`
-`rpcpassword=password`
-`staking=0`
-`daemon=1`
-`gen=0`
-`masternode=1`
-`masternodeprivkey=YOUR_KEY`
-`externalip=YOUR_EXTERNAL_IP`
-
+* Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.Conf` and add the your parameters [like this example](https://github.com/MoneyBagCoin/MoneyBagCoin/blob/master/examples/MoneyBagCoin.conf)
 * Start the wallet with `./moneybagcoind`
 * Start the masternode with `./moneybagcoind masternode start`
 * Check if you are on the masternode list `./moneybagcoind masternode list pubkey`
