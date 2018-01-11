@@ -20,8 +20,8 @@ For security reasons, plese made a backup of your wallet.dat before start
 
 # Linux daemon
 * [Install it](https://github.com/MoneyBagCoin/MoneyBagCoin/wiki/Linux-Install) , sync and follow this commands
-* `./moneybagcoind masternode genkey` (Copy it)
-* `./moneybagcoind getaccountaddress MN` (to create the MasterNode address)
+* `./moneybagcoind masternode genkey` (Copy the response)
+* `./moneybagcoind getaccountaddress MN` (To create a new address for the MasterNode)
 * Transfer 30.000 MNB to the address created on previous step and, and wait for 20 confirmations
 * `./moneybagcoind masternode outputs`
 * Stop the wallet with `./moneybagcoind stop`
