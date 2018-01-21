@@ -32,7 +32,6 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Check if you are on the masternode list `./moneybagcoind masternode list pubkey`
 
 
-
 # Cold/Hot Wallet Setup
 
 * Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), [Google GCP](https://cloud.google.com/), etc. 
