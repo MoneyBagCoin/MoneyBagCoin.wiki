@@ -58,7 +58,7 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Stop the wallet with `./moneybagcoind stop`
 * Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.conf` and the same config than your local wallet 
 * Start the wallet with `./moneybagcoind`
-* Start the Masternode with `./moneybagcoind masternode debug` you will get `masternode started remotely` response
+* Start the Masternode with `./moneybagcoind masternode debug` you will get _masternode started remotely_ response
 
 * Check if you are on the QT Wallet Masternode list
 
