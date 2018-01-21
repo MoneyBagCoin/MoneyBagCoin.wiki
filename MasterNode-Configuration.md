@@ -33,14 +33,7 @@ For security reasons, plese made a backup of your wallet.dat before start
 
 
 # Cold/Hot Wallet Setup
-
-* Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), [Google GCP](https://cloud.google.com/), etc. 
-   - Recommended VPS size at least 1gb RAM 
-   - **It must be Ubuntu 16.04 (Xenial)**
-* Make sure you have a transaction of exactly 30000 win your desktop cold wallet.
-
-## QT Wallet Setup Part
-
+## QT Wallet Setup
 * Synchronized your local wallet.
 * Go to _MoneyBag Nodes_ section and select _MoneyBag Nodes_ tab
 * Click on _Create..._ button
@@ -54,10 +47,12 @@ For security reasons, plese made a backup of your wallet.dat before start
   * Linux: `~/.MoneyBagCoin`
 * Replace the rpcuser, rpcpass and port field.
 * Restart the wallet
-* Press button _Start_ to start your MoneyBagNode
+* Press button _Start_ to start your MoneyBag MasterNode
 
-## VPS Setup Part
-
+## VPS Setup 
+* Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), [Google GCP](https://cloud.google.com/), etc. 
+   - Recommended VPS size at least 1gb RAM 
+   - **It must be Ubuntu 16.04 (Xenial)**
 * Log into your VPS and [install the MoneyBag daemon following this guide](https://github.com/MoneyBagCoin/MoneyBagCoin/wiki/Linux-Install)
 * Wait for Synchronize it
 * Stop the wallet with `./moneybagcoind stop`
