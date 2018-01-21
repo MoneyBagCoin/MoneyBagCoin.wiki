@@ -40,7 +40,7 @@ For security reasons, plese made a backup of your wallet.dat before start
    - **It must be Ubuntu 16.04 (Xenial)**
 * Make sure you have a transaction of exactly 30000 win your desktop cold wallet.
 
-## QT Wallet Setup Part 1
+## QT Wallet Setup Part
 
 * Synchronized your local wallet.
 * Go to _MoneyBag Nodes_ section and select _MoneyBag Nodes_ tab
@@ -57,9 +57,10 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Restart the wallet
 * Press button _Start_ to start your MoneyBagNode
 
-## VPS Setup Part 1
+## VPS Setup Part
 
 * Log into your VPS and [install the MoneyBag daemon following this guide](https://github.com/MoneyBagCoin/MoneyBagCoin/wiki/Linux-Install)
+* Wait for Synchronize it
 * Stop the wallet with `./moneybagcoind stop`
 * Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.conf` and the same config than your local wallet 
 * Start the wallet with `./moneybagcoind`
