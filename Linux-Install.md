@@ -1,5 +1,8 @@
 # Build linux daemon
 
+If you are looking for prebuilt daemon, you can download it from [here](https://github.com/MoneyBagCoin/MoneyBagCoin/releases/latest)
+
+
 Tested on Ubuntu 16.04 but it will works on other debian based SO
 
 `sudo apt-get update`
