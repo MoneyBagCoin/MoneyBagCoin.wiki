@@ -8,6 +8,7 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Click on _Create..._ button
 * In the Alias field, write any name your MoneyBagNode.
 * In the Address field, your external IP address : port P2P (default 43210) click OK.
+* Open the port on your router/firewall
 * Click _Copy address_ button and Send to the address 30000 MNB exactly, and wait for 20 confirmations
 * Click button “Get Config” and copy the contents.
 * Create or Edit a file named MoneyBagCoin.conf inside this folder
@@ -27,6 +28,7 @@ For security reasons, plese made a backup of your wallet.dat before start
 * `./moneybagcoind masternode outputs`
 * Stop the wallet with `./moneybagcoind stop`
 * Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.conf` and add your parameters [like this example](https://github.com/MoneyBagCoin/MoneyBagCoin/blob/master/examples/MoneyBagCoin.conf)
+* Open the port on your router/firewall
 * Start the wallet with `./moneybagcoind`
 * Start the masternode with `./moneybagcoind masternode start`
 * Check if you are on the masternode list `./moneybagcoind masternode list pubkey`
@@ -46,6 +48,7 @@ For security reasons, plese made a backup of your wallet.dat before start
   * Mac: `~/Library/Application Support/MoneyBagCoin`
   * Linux: `~/.MoneyBagCoin`
 * Replace the rpcuser, rpcpass and port field.
+* Open the port on your router/firewall
 * Restart the wallet
 * Press button _Start_ to start your MoneyBag MasterNode
 
@@ -57,9 +60,9 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Wait for Synchronize it
 * Stop the wallet with `./moneybagcoind stop`
 * Edit the config with `nano ~/.MoneyBagCoin/MoneyBagCoin.conf` and the same config than your local wallet 
+* Open the port on your router/firewall
 * Start the wallet with `./moneybagcoind`
 * Start the Masternode with `./moneybagcoind masternode debug` you will get _masternode started remotely_ response
 
 * Check if you are on the QT Wallet Masternode list
-
 
