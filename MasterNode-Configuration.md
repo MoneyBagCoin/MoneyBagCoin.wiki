@@ -53,7 +53,7 @@ For security reasons, plese made a backup of your wallet.dat before start
 * Press button _Start_ to start your MoneyBag MasterNode
 
 ## VPS Setup 
-* Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), [Google GCP](https://cloud.google.com/), etc. 
+* Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/27844ae8c478), [Vultur](https://www.vultr.com/?ref=7311163), [Amazon AWS](https://aws.amazon.com/es/), etc. 
    - Recommended VPS size at least 1gb RAM 
    - **It must be Ubuntu 16.04 (Xenial)**
 * Log into your VPS and [install the MoneyBag daemon following this guide](https://github.com/MoneyBagCoin/MoneyBagCoin/wiki/Linux-Install)
