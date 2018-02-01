@@ -22,5 +22,5 @@
 * **Splash Image**
   * https://moneybagcoin.com/wp-content/uploads/2018/02/MoneyBagCoin_Splash.png
 
-* **ico File **
- * https://moneybagcoin.com/wp-content/uploads/2018/02/MoneyBagCoin.ico
+* **ico file**
+  * https://moneybagcoin.com/wp-content/uploads/2018/02/MoneyBagCoin.ico
